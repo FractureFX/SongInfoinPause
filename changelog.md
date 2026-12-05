@@ -1,3 +1,6 @@
+# v1.0.11
+- Now uses built-in song icon
+
 # v1.0.10
 - Android support
 

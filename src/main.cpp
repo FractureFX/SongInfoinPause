@@ -19,9 +19,9 @@ class $modify(MyPauseLayer, PauseLayer) {
 			return;
 		}
 
-		auto sprlabel = CCSprite::create("songspr.png"_spr);
+		auto sprlabel = CCSprite::createWithSpriteFrameName("gj_songIcon_001.png");
 		auto spr = CircleButtonSprite::create(sprlabel, geode::CircleBaseColor::Green, geode::CircleBaseSize::Medium);
-		sprlabel->setScale(1.0f);
+		sprlabel->setScale(1.9f);
 		sprlabel->setPositionX(24);
 		spr->setScale(0.6f);
 		auto btn = CCMenuItemSpriteExtra::create(
@@ -35,7 +35,7 @@ class $modify(MyPauseLayer, PauseLayer) {
 	void onSongInfoButton(CCObject* sender) {
 		auto pl = PlayLayer::get();
 		auto lvl = pl->m_level;
-		auto songID = lvl->m_songID;
+		auto songID = lvl->m_songID; 
 		auto mdm = MusicDownloadManager::sharedState();
 		auto songinfo = mdm->getSongInfoObject(songID);
 
